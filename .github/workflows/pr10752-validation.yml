@@ -1,0 +1,51 @@
+name: PR10752 Historical Validation
+on:
+  workflow_dispatch:
+    inputs:
+      pr_number:
+        description: Historical experiment PR number
+        required: true
+        type: number
+  workflow_run:
+    workflows: [PR10752 Historical Trigger]
+    types: [completed]
+permissions:
+  contents: read
+  pull-requests: write
+  statuses: write
+  actions: read
+jobs:
+  replay:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.event == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          sparse-checkout: validation
+          persist-credentials: false
+      - uses: actions/checkout@v5
+        with:
+          ref: ecceb7ea433bc35f8b78d5e81ae681ace5780e6c
+          path: checker
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout: |
+            scripts
+            .github/workflows
+          persist-credentials: false
+      - name: Replay historical evidence with pinned checker
+        env:
+          GH_TOKEN: ${{ github.token }}
+          INFERENCE_API_KEY: ${{ secrets.INFERENCE_API_KEY }}
+          INFERENCE_BASE_URL: https://inference-api.nvidia.com/v1
+          CI_BOT_TARGET_MODEL: openai/openai/gpt-6-luna
+          CI_BOT_TARGET_TIMEOUT_SECONDS: '480'
+          REQUESTED_PR: ${{ inputs.pr_number }}
+        run: python3 validation/pr10752_replay.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pr10752-validation-evidence
+          path: reports/
