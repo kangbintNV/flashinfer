@@ -1,0 +1,12 @@
+name: PR10752 Historical Trigger
+on:
+  pull_request:
+    branches: ["codex/validate10752-20261214-*"]
+    types: [opened, synchronize, reopened]
+permissions: {}
+jobs:
+  trigger:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - run: echo "Historical validation requested"
