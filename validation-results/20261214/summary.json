@@ -1,0 +1,85 @@
+{
+  "checker_sha": "ecceb7ea433bc35f8b78d5e81ae681ace5780e6c",
+  "actual_fork_prs": 60,
+  "api_prs": 30,
+  "bot_prs": 30,
+  "distinct_merged_source_prs": 60,
+  "prior_source_pr_overlap": 0,
+  "native_statuses_from_github_actions_bot": 60,
+  "api_states": {
+    "failure": 5,
+    "success": 25
+  },
+  "api_outcomes": {
+    "blocking": 5,
+    "warning": 3,
+    "compatible_or_no_risk": 22
+  },
+  "api_finding_classifications": {
+    "LIKELY_BREAKING": 27,
+    "BREAKING": 17,
+    "NON_BREAKING": 18
+  },
+  "api_comment_delivery": {
+    "total": 44,
+    "line": 44,
+    "file": 0,
+    "posted": 44,
+    "updated": 0,
+    "unplaced": 0,
+    "failed": 0
+  },
+  "bot_native_formal_states": {
+    "error": 1,
+    "success": 29
+  },
+  "bot_native_formal_reasons": {
+    "service_error": 1,
+    "docs_only": 5,
+    "bot_response_found": 21,
+    "cpu_only": 1,
+    "benchmark_only": 2
+  },
+  "bot_native_no_reply_diagnostic_reasons": {
+    "cpu_only": 3,
+    "command_missing": 8,
+    "service_error": 10
+  },
+  "native_latest_model_calls": 11,
+  "native_latest_model_http_statuses": {
+    "403": 11
+  },
+  "local_effective_classifications": {
+    "cpu_only": 7,
+    "docs_only": 5,
+    "benchmark_only": 2,
+    "gpu_required": 16
+  },
+  "local_real_model_calls": 22,
+  "local_model_http_statuses": {
+    "200": 22
+  },
+  "local_llm_case_classifications": {
+    "cpu_only": 3,
+    "gpu_required": 8
+  },
+  "local_deterministic_no_reply_case_classifications": {
+    "docs_only": 5,
+    "cpu_only": 4,
+    "benchmark_only": 2,
+    "gpu_required": 8
+  },
+  "tree_and_changed_path_audits_passed": 60,
+  "checker_source_files_hash_verified": 28,
+  "metadata_overlays": [
+    ".github/workflows",
+    "experiments/pr10752-source.json"
+  ],
+  "limitations": [
+    "Historical I/O adapter maps independent base branches to main; upstream event resolvers and branch protection are not verified.",
+    "Authentic original bot replies are source evidence only; no bot impersonation. Their revision/pipeline/result correspondence is not established by this checker.",
+    "GitHub-hosted inference returns HTTP 403; all 11 local LLM cases are supplemental, not native Actions LLM successes.",
+    "Selection uses checker preflight for coverage and is not an independent accuracy benchmark.",
+    "No GPU kernels, bot test commands, merges or upstream writes were performed."
+  ]
+}
