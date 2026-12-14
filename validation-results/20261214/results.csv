@@ -29,7 +29,7 @@ api,10378,307,success,compatible_or_no_risk,,,,https://github.com/kangbintNV/fla
 api,10377,308,success,compatible_or_no_risk,,,,https://github.com/kangbintNV/flashinfer/pull/308,https://github.com/kangbintNV/flashinfer/actions/runs/49260722875
 api,10374,309,success,compatible_or_no_risk,,,,https://github.com/kangbintNV/flashinfer/pull/309,https://github.com/kangbintNV/flashinfer/actions/runs/49260737857
 api,10371,310,success,compatible_or_no_risk,,,,https://github.com/kangbintNV/flashinfer/pull/310,https://github.com/kangbintNV/flashinfer/actions/runs/49260745339
-bot,10588,281,error,,service_error,,cpu_only,https://github.com/kangbintNV/flashinfer/pull/281,https://github.com/kangbintNV/flashinfer/actions/runs/49260483279
+bot,10588,281,error,,service_error,,cpu_only,https://github.com/kangbintNV/flashinfer/pull/281,https://github.com/kangbintNV/flashinfer/actions/runs/49262897172
 bot,10479,311,success,,docs_only,,docs_only,https://github.com/kangbintNV/flashinfer/pull/311,https://github.com/kangbintNV/flashinfer/actions/runs/49260913624
 bot,10313,312,success,,docs_only,,docs_only,https://github.com/kangbintNV/flashinfer/pull/312,https://github.com/kangbintNV/flashinfer/actions/runs/49260927529
 bot,10269,313,success,,docs_only,,docs_only,https://github.com/kangbintNV/flashinfer/pull/313,https://github.com/kangbintNV/flashinfer/actions/runs/49260933896
