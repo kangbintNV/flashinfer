@@ -39,7 +39,7 @@ jobs:
       - name: Replay historical evidence with pinned checker
         env:
           GH_TOKEN: ${{ github.token }}
-          INFERENCE_API_KEY: ${{ secrets.PR10752_INFERENCE_API_KEY }}
+          INFERENCE_API_KEY: ${{ secrets.INFERENCE_API_KEY }}
           INFERENCE_BASE_URL: https://inference-api.nvidia.com/v1
           CI_BOT_TARGET_MODEL: openai/openai/gpt-6-luna
           CI_BOT_TARGET_TIMEOUT_SECONDS: '360'
