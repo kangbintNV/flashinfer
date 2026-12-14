@@ -1,4 +1,5 @@
 name: PR10752 Historical Validation
+run-name: PR10752 ${{ github.event_name == 'workflow_dispatch' && inputs.pr_number || github.event.workflow_run.head_branch }}
 on:
   workflow_dispatch:
     inputs:
@@ -41,7 +42,7 @@ jobs:
           INFERENCE_API_KEY: ${{ secrets.INFERENCE_API_KEY }}
           INFERENCE_BASE_URL: https://inference-api.nvidia.com/v1
           CI_BOT_TARGET_MODEL: openai/openai/gpt-6-luna
-          CI_BOT_TARGET_TIMEOUT_SECONDS: '480'
+          CI_BOT_TARGET_TIMEOUT_SECONDS: '360'
           REQUESTED_PR: ${{ inputs.pr_number }}
         run: python3 validation/pr10752_replay.py
       - uses: actions/upload-artifact@v4
