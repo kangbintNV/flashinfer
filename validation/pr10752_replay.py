@@ -9,6 +9,7 @@ import os
 from pathlib import Path
 import subprocess
 import sys
+import time
 import urllib.request
 from dataclasses import asdict
 
@@ -215,6 +216,21 @@ def main():
         "origin",
         actual["head"]["sha"],
     )
+    if spec["lane"] == "bot" and spec["source_number"] == 10588:
+        model = bot.InferenceHub()
+        model.deadline = time.monotonic() + 65
+        try:
+            answer = model.complete({}, 'Return exactly {"ok":true} as JSON.')
+            save("service-probe.json", {"ok": answer.get("ok") is True})
+        except Exception as error:
+            save(
+                "service-probe.json",
+                {
+                    "ok": False,
+                    "status_code": getattr(error, "status_code", None),
+                    "error": str(error)[:500],
+                },
+            )
     os.chdir(CODE)
     result = {
         "lane": spec["lane"],
