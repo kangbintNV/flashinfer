@@ -1,0 +1,43 @@
+{
+  "lane": "bot",
+  "source_number": 10491,
+  "source_base": "deeae69e41de79f4e630d1a7efb73b8ceeaddf61",
+  "source_head": "c231c547eb23c58f8e0aa9c0738776c12b66dfbe",
+  "snapshot_sha": "94799d9f8506e8ceb8ecb64850d47d2d877decbe",
+  "checker_sha": "ecceb7ea433bc35f8b78d5e81ae681ace5780e6c",
+  "checker_hashes": {
+    "scripts/infra/check_pr_api_diff.py": "32ae7f84fc53945f4c95f3f56acaf9702edf8e00fd0680256f191c65f95178dd",
+    "scripts/infra/pr_checks/__init__.py": "a88ff945e2ff31eb48461b963883ad5ffbed47e55e0ffbab0570d510130e0302",
+    "scripts/infra/pr_checks/ai_test_scope.py": "d3623e4c5f218c500c69fb9c1f4982966378a84d759c0836ba2fb2392bad2e04",
+    "scripts/infra/pr_checks/api_anchors.py": "68425d531bc0751b285044cecf596f79c312b177cc0998a60f244d6d07cceeb7",
+    "scripts/infra/pr_checks/api_codeowners.py": "1147e6e98674779889b7d1a1d1ccd69b6e22e61ada2c9fb4a04d0853fb016f16",
+    "scripts/infra/pr_checks/api_compact.py": "2236efc4b5ee6c8a7f28c3abe6d3aab4362576cc0cafe26252e3b9f02c148f6e",
+    "scripts/infra/pr_checks/api_gate.py": "98ab8cf270613d43fd9ddb9c89810bd57aec61a4c64e4ebbef8e3d72bb3977e9",
+    "scripts/infra/pr_checks/api_report.py": "fb3dafffbc89769a266bd14baf259f1ab65c8655366b0e232207dadddbab5f64",
+    "scripts/infra/pr_checks/bot_run_rules.py": "f9f786636d7649b5a5d31ffa17c37dafe91162aa6a989e71a0b3e877bb6a5e2e",
+    "scripts/infra/pr_checks/check_api_docs.py": "bdd9b1531b75117f235638c5ed9fca7ffb8614df1dcc647999c3740a9c56531b",
+    "scripts/infra/pr_checks/check_bot_run_request.py": "9a45539e0985729d4b4629c6fc3a6b6af2acc972cda593cd63d7f2ae137e010d",
+    "scripts/infra/pr_checks/check_cross_sources.py": "82b3cfdb19aeecabdf78066efee882c95d3aba052539c419c173a43deb43f61d",
+    "scripts/infra/pr_checks/check_docstrings.py": "4a51253a0574f39017a3224e8e9fd69fadd012124268eb1a6729cb8869cc813a",
+    "scripts/infra/pr_checks/check_skip_all.py": "97c7b4f5cb767b244efebb29ff752137ea9a9f2aafc78462908819f5efbc0561",
+    "scripts/infra/pr_checks/check_trace_coverage.py": "77b67a0d6cc782b86dcabad7752301919ffdf2368277680be0b25bb9d1577fc7",
+    "scripts/infra/pr_checks/configure_checks.py": "e7b90651008af9e92efc313a4a1fb9b07727544e5dfc4aff5a5a9fe2bbbf58fa",
+    "scripts/infra/pr_checks/experimental_test_scope.py": "2a37a93cba2392beeabe07a3a7f4084eb0936ca3fdfddcbed574c51dd21f0e14",
+    "scripts/infra/pr_checks/git_compare.py": "51791044b6390b419fdc4ea4cd57457a6ba243092ecb6a32e68296b08234dfa2",
+    "scripts/infra/pr_checks/github_api.py": "e64fb343d855ec404140b47430cdc591af6f901c3b3fbd57e7707bab6ca9dad6",
+    "scripts/infra/pr_checks/gpu_impact.py": "d09ce88c654557b7c0e6e09c8d3cd02dff85acb87fc898331090b9a818ec61d2",
+    "scripts/infra/pr_checks/inspect_sources.py": "cbb0b102e18095c4d3886a8094aad6d2f303932b67ca88b9d8df917c6ec59c69",
+    "scripts/infra/pr_checks/merged_source.py": "0a37e82d7375c90e9d6bc0cd69649e37993fa1ebe9663232252de130fa78dfb1",
+    "scripts/infra/pr_checks/pr_test_history.py": "fd151c8d64cc3dd26aa423c203c0c06c19b216ad883b24ae4d8925cc709a43c0",
+    "scripts/infra/pr_checks/register_checks.py": "6562a91b95e1aea315c9801ee6d0bab1c80ee4c4d304050eae83ea20773d55a1",
+    "scripts/infra/pr_checks/replay_ai_scope.py": "31f5eee5b56a8a68e87612cba6a7f677ec5bf33c0880d9f5ad4a09ebd94e0bf0",
+    "scripts/infra/pr_checks/scope_evidence.py": "95cf913d8b4c9f3ee62cf7d6884196d31919e7a4f46adb89a60d9ea55c93720a",
+    "scripts/infra/pr_checks/targeted_lane_scope.py": "29e292a3d62fde144b6d8a3b25f72bb6ab299de6e193581f237ae265806afe7b",
+    "scripts/infra/pr_checks/write_reports.py": "72c60e6aaf4a67b5bc0c69ba9b2b5739d2cee8796f121a924fca1ccfc4fb8ebc"
+  },
+  "snapshot_mode": "landed merge first-parent comparison",
+  "metadata_overlays": [
+    ".github/workflows",
+    "experiments/pr10752-source.json"
+  ]
+}
