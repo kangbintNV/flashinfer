@@ -1,0 +1,23 @@
+name: PR10752 Inference Diagnostic
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          sparse-checkout: validation
+          persist-credentials: false
+      - name: Compare exact minimal requests and user agents
+        env:
+          INFERENCE_API_KEY: ${{ secrets.INFERENCE_API_KEY }}
+        run: python3 validation/pr10752_inference_diagnostic.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: inference-diagnostic
+          path: inference-diagnostic.json
