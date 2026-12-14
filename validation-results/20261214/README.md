@@ -113,3 +113,12 @@ Full native inputs, model requests and output evidence are attached to the Actio
 - [Current-credential hosted request](https://github.com/kangbintNV/flashinfer/actions/runs/49259904085): HTTP 403.
 - [Minimal hosted probe and retained formal error](https://github.com/kangbintNV/flashinfer/actions/runs/49260483279): HTTP 403.
 - [Retest after user rotated INFERENCE_API_KEY](https://github.com/kangbintNV/flashinfer/actions/runs/49262897172): workflow reads the existing secret; both minimal probe and actual checker request still return HTTP 403. Secret update at 10:14:23 UTC preceded this 10:15:01 UTC dispatch.
+
+## Hosted/local request comparison after secret rotation
+
+The [dedicated hosted diagnostic](https://github.com/kangbintNV/flashinfer/actions/runs/49263576843) repeated the successful local smoke-test request format. OpenAI and Azure Luna routes were each tested with the default Python User-Agent and the checker User-Agent. Local: 4/4 HTTP 200 with the requested response; hosted: 4/4 HTTP 403. The hosted response is an HTML page with `Server: awselb/2.0`, which points toward an ingress access policy; the exact gateway rule has not been confirmed. Changing model channel or User-Agent did not resolve it.
+
+The current hosted secret is present and has no outer whitespace, line breaks, outer quotes or duplicated Bearer prefix. Its value cannot be read back for comparison. Local requests use the shared environment OPENAI_API_KEY; hosted requests use the current repository INFERENCE_API_KEY. Earlier experiments also copied a locally working credential into a temporary hosted secret and received HTTP 403.
+
+- [Local probe evidence](inference-local-probe.json)
+- [Hosted probe evidence](inference-hosted-probe.json)

@@ -1,0 +1,51 @@
+{
+  "credential_shape": {
+    "present": true,
+    "outer_whitespace": false,
+    "contains_line_break": false,
+    "includes_bearer_prefix": false,
+    "outer_quotes": false
+  },
+  "results": [
+    {
+      "model": "openai/openai/gpt-6-luna",
+      "user_agent": "Python default",
+      "status": 403,
+      "error": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n</body>\r\n</html>\r\n",
+      "headers": {
+        "Server": "awselb/2.0",
+        "Content-Type": "text/html"
+      }
+    },
+    {
+      "model": "openai/openai/gpt-6-luna",
+      "user_agent": "FlashInfer-CI-Bot",
+      "status": 403,
+      "error": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n</body>\r\n</html>\r\n",
+      "headers": {
+        "Server": "awselb/2.0",
+        "Content-Type": "text/html"
+      }
+    },
+    {
+      "model": "azure/openai/gpt-6-luna",
+      "user_agent": "Python default",
+      "status": 403,
+      "error": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n</body>\r\n</html>\r\n",
+      "headers": {
+        "Server": "awselb/2.0",
+        "Content-Type": "text/html"
+      }
+    },
+    {
+      "model": "azure/openai/gpt-6-luna",
+      "user_agent": "FlashInfer-CI-Bot",
+      "status": 403,
+      "error": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n</body>\r\n</html>\r\n",
+      "headers": {
+        "Server": "awselb/2.0",
+        "Content-Type": "text/html"
+      }
+    }
+  ]
+}

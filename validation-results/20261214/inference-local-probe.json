@@ -1,0 +1,39 @@
+{
+  "credential_shape": {
+    "present": true,
+    "outer_whitespace": false,
+    "contains_line_break": false,
+    "includes_bearer_prefix": false,
+    "outer_quotes": false
+  },
+  "results": [
+    {
+      "model": "openai/openai/gpt-6-luna",
+      "user_agent": "Python default",
+      "status": 200,
+      "returned_model": "openai/openai/gpt-6-luna",
+      "content": "HUB_OK 17+25=42"
+    },
+    {
+      "model": "openai/openai/gpt-6-luna",
+      "user_agent": "FlashInfer-CI-Bot",
+      "status": 200,
+      "returned_model": "openai/openai/gpt-6-luna",
+      "content": "HUB_OK 17+25=42"
+    },
+    {
+      "model": "azure/openai/gpt-6-luna",
+      "user_agent": "Python default",
+      "status": 200,
+      "returned_model": "azure/openai/gpt-6-luna",
+      "content": "HUB_OK 17+25=42"
+    },
+    {
+      "model": "azure/openai/gpt-6-luna",
+      "user_agent": "FlashInfer-CI-Bot",
+      "status": 200,
+      "returned_model": "azure/openai/gpt-6-luna",
+      "content": "HUB_OK 17+25=42"
+    }
+  ]
+}
